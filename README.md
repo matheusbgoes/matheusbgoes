@@ -1,50 +1,63 @@
 # Hi, I'm Matheus Góes 👋
-**Full Stack Engineer | Data Intelligence | AI & Automation**
+
+**Junior Software Engineer | Backend, Data & Applied AI (Node.js · Python · Java · SQL)**
 
 <p align="left">
-  <a href="https://linkedin.com/in/matheusgoesdev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mateusg96@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://youtube.com/@DevTheuss" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://linkedin.com/in/matheusgoesdev">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mateusg96@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://youtube.com/@DevTheuss">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
 </p>
-
----
 
 ### 💻 Professional Profile
 
-```💡 Software Developer focused on engineering scalable end-to-end systems, optimizing business operations, and implementing practical AI solutions.```
+```text
+💡 Developer in consolidation combining 9 years of business analytics & Python/SQL automation with production backend, database, and cloud engineering.
+```
 
-* ⚙️ **Backend & Architecture:** Hands-on experience building resilient services with **Java (Spring Boot)** and **Node.js**, leveraging SOLID principles, immutable DTOs, and clean architecture pattern designs.
-* 📊 **Data-Driven Automation:** Designed custom Python ETL pipelines that processed **over 50K monthly commercial records**, successfully reducing report turnaround time by **65%**.
-* 🤖 **Applied Artificial Intelligence:** Implementing predictive models and advanced conversational LLM features using **Spring AI** and **Google AI Studio**.
+- ⚙️ **Backend & Legacy Modernization (Hemobrás – GTIC):** Contributing to production corporate systems with **Node.js, TypeScript, Express, Sequelize, MySQL 8, Next.js & React** — including legacy Java/Servlets rewrite (56 tables, strict ACID schema contract), initial spreadsheet loads (`xlsx`), JWT/RBAC & refresh-token rotation (SHA-256 `httpOnly` cookies), `FULLTEXT` search, `node-cron` jobs, 60+ API/E2E checks, and Docker Compose + Nginx (TLS).
+- ☕ **Full Stack Architecture:** Building REST APIs in **Java 21 (Spring Boot)** with immutable DTOs (Java Records), OpenAPI/Swagger, centralized exception handling, PostgreSQL/Supabase, React, and Tailwind CSS.
+- 📊 **Data & Automation:** Designed Python ETL pipelines processing 50K+ monthly commercial records (65% faster reporting), SQL credit-risk analytics (+18% healthy approval rate), and REST integrations (-40% manual errors).
+- 🤖 **Cloud & Applied AI:** AWS Serverless (Lambda, S3, Step Functions, CloudFormation), RAG flows, and LLM integrations (Claude API, Model Context Protocol — MCP, Google Gemini, Amazon Bedrock, Google Vertex AI).
+
+---
+
+### 🚀 Featured Projects
+
+- **[Vantage ERP](https://github.com/matheusbgoes/vantage-erp)** — Full Stack inventory management & predictive demand platform (`Java 21`, `Spring Boot`, `PostgreSQL/Supabase`, `React`, `Tailwind CSS`, `Docker`)
+- **[FinAI - Agente de Inteligência Financeira](https://github.com/matheusbgoes/FinAI-Agente-de-Inteligencia-Financeira)** — Conversational RAG assistant built with `Python`, `Google Gemini`, and `Streamlit`
+- **[AWS Serverless & Step Functions](https://github.com/matheusbgoes/aws-lambda-s3-automation)** · **[Workflow ASL & CloudFormation](https://github.com/matheusbgoes/meu-workflow-aws-step-functions)** — Event-driven S3/Lambda automation, state machines (ASL), and IaC templates
 
 ---
 
 ### 🛠️ Technical Ecosystem
 
-| Category | Technologies & Tools |
+| Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=flat-square&logo=mysql&logoColor=white) |
-| **Frameworks & Libs** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) |
-| **Cloud & Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) |
+| **Languages** | `Python` · `TypeScript` · `Java (21)` · `JavaScript` · `SQL` |
+| **Backend & Web** | `Node.js` · `Express` · `Spring Boot` · `FastAPI` · `React` · `Next.js` · `Tailwind CSS` |
+| **Databases & Data** | `MySQL 8` · `PostgreSQL` · `Supabase` · `Sequelize` · `JPA/Hibernate` · `Pandas` · `Power BI` |
+| **Cloud, DevOps & AI** | `AWS (Lambda, S3, Step Functions, EC2, RDS)` · `Docker` · `Linux` · `Nginx` · `Claude API / MCP` · `RAG` |
 
 ---
 
-### 🏅 Certified Credentials
+### 🏅 Education & Credentials
 
-* 🎓 **B.S. in Systems Analysis and Development** – UNINTER (Expected 2027)
-* 🤖 **Google AI Professional Certificate** – ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white)
-* ☕ **Backend Java & Spring AI Bootcamp** – ![NTT Data](https://img.shields.io/badge/NTT_Data-006699?style=flat-square&logo=ntt&logoColor=white)
-* 🐍 **Python for Data Analysis & Automation** – ![Accenture](https://img.shields.io/badge/Accenture-A12B2F?style=flat-square&logo=accenture&logoColor=white)
-* ☁️ **Cloud Fundamentals with AWS Bootcamp** – ![AWS](https://img.shields.io/badge/AWS_GFT-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
+- 🎓 **B.Tech. in Systems Analysis and Development** – UNINTER (Expected 2027)
+- 🤖 **Anthropic Learning Platform (18 Official Certifications, 2026)** – Claude API, MCP, Claude Code, Amazon Bedrock & Google Vertex AI
+- 🧠 **Google AI Professional Certificate** – Google & Coursera (2026)
+- 🐍 **Python for Data Analysis & Automation** – DIO / Accenture (2026)
+- ☁️ **Cloud Fundamentals with AWS** – DIO / GFT & AWS (2026)
 
 ---
 
-### 📊 GitHub Analysis
+### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=matheusbgoes&theme=tokyonight&bg_color=0d1117&hide_border=true" width="100%" alt="Matheus's Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Open_Source_Contributions-Active-3ECF8E?style=for-the-badge&logo=github" alt="GitHub Contributions" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=matheusbgoes&theme=tokyonight&bg_color=0d1117&hide_border=true" alt="GitHub Activity Graph" />
 </p>
