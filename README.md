@@ -1,6 +1,6 @@
 # Hi, I'm Matheus Góes 👋
 
-**Junior Software Engineer | Backend, Data & Applied AI (Node.js · Python · Java · SQL)**
+**Software Engineer | Backend, Data & Applied AI (Node.js · Python · Java · SQL)**
 
 <p align="left">
   <a href="https://linkedin.com/in/matheusgoesdev">
