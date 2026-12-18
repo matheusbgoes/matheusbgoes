@@ -1,6 +1,7 @@
 # Olá, eu sou o Matheus Góes 👋
 
 **Desenvolvedor Backend · Engenharia de Dados · Cloud & IA Aplicada**
+
 *Node.js · Python · Java · TypeScript · SQL · Docker · AWS*
 
 <p align="left">
@@ -18,31 +19,45 @@
   </a>
 </p>
 
-> 💡 **Sobre mim:** Estagiário de TI na **Hemobrás** e graduando em **Análise e Desenvolvimento de Sistemas (UNINTER · 2027)**. Fiz transição da gestão comercial — onde comecei a programar automatizando processos reais em Python e SQL — para o desenvolvimento de software, dados e soluções em nuvem.
+> 💡 **Sobre mim:** Estagiário de TI na **Hemobrás** e graduando em **ADS (UNINTER · 2027)**. Venho de uma trajetória de 9 anos na gestão comercial, onde comecei a programar resolvendo gargalos operacionais com Python e SQL. Hoje atuo em equipe no desenvolvimento e qualidade de sistemas em produção, unindo visão de negócio a código testado, containers e nuvem.
 
 ---
 
-### 🔍 O que eu sei e o que faço na prática
+### 🔍 Como Gero Valor Hoje (Na Prática)
 
-- **⚙️ Backend & Sistemas Web (`Hemobrás – GTIC`)**
-  Atuação em equipe no desenvolvimento, modernização e qualidade de sistemas internos em produção com **Node.js, TypeScript, Express, Sequelize, MySQL 8, Next.js e React** — incluindo apoio na reescrita de sistema legado Java (56 tabelas, transações ACID), autenticação **JWT/RBAC**, rotação de refresh token (`SHA-256` em cookie `httpOnly`), proteção contra XSS, busca `FULLTEXT`, rotinas agendadas (`node-cron`), **60+ verificações de API/E2E** e ambientes em **Docker Compose + Nginx (TLS)**.
+- **⚙️ Desenvolvimento em Produção (`Hemobrás – GTIC`)**
+  Apoio e execução junto ao time de TI na evolução e modernização de sistemas internos com **Node.js, TypeScript, Express, Sequelize, MySQL 8, Next.js e React** — trabalhando em bases reais (56 tabelas com contrato ACID), autenticação **JWT/RBAC**, rotação de tokens (`SHA-256`), proteção contra XSS, busca `FULLTEXT`, rotinas `node-cron`, **60+ testes de API/E2E** e ambientes **Docker Compose + Nginx (TLS)**.
 
-- **📊 Dados, SQL & Automação de Processos**
-  Experiência prática transformando gargalos operacionais em código: scripts em **Python (Pandas)** para automação de relatórios (+50 mil registros/mês, **-65% no tempo de geração**), consultas analíticas em **MySQL** (**+18% na aprovação saudável de crédito PJ**), integrações via **API REST** (**-40% de falhas manuais**) e indicadores em **Power BI**.
+- **📊 Da Gestão Comercial para Dados & Automação (`Top Light`)**
+  Evolução natural da operação para a programação: comecei automatizando relatórios em **Python (Pandas)** (+50 mil registros/mês, **-65% no tempo de geração**), evoluí para consultas analíticas em **MySQL** (**+18% na aprovação saudável de crédito PJ**) e construí integrações via **API REST** (**-40% de falhas manuais**), além de indicadores em **Power BI**.
 
-- **☕ Full Stack, Cloud AWS & IA Aplicada**
-  Desenvolvimento de APIs em **Java (Spring Boot)** com DTOs imutáveis, Swagger/OpenAPI e **PostgreSQL/Supabase**; fluxos serverless na **AWS (`Lambda`, `S3`, `Step Functions`, `CloudFormation`)** com testes unitários (`unittest`) e **CI no GitHub Actions**; e assistentes com **LLMs & RAG** (**Claude API, MCP, Google Gemini, Amazon Bedrock e Google Vertex AI**).
+- **🧱 Padrão de Engenharia nos Projetos**
+  Foco em código verificável e reproduzível: **DTOs imutáveis**, validação de entradas, variáveis de ambiente (`.env`), logs estruturados em JSON, **Docker**, **testes automatizados** e **GitHub Actions CI**.
 
 ---
 
-### 🚀 Projetos em Destaque (Código + Demo Online)
+### 🚀 Projetos em Destaque (Código + Demo + CI)
 
-| Projeto | O que entrega | Stack Principal | Acessos |
+| Projeto | O que resolve | Stack | Status & Acessos |
 | :--- | :--- | :--- | :--- |
-| **Vantage ERP** | Sistema comercial Full Stack com módulo preditivo de ruptura de estoque (Vantage AI) | `Java` · `Spring Boot` · `PostgreSQL` · `React` · `Docker` · `CI` | [Código](https://github.com/matheusbgoes/vantage-erp) · [Demo](https://vantage-erp-backend.onrender.com/) |
-| **FinAI** | Assistente conversacional de investimentos com RAG local, guardrails e chat interativo | `Python` · `Google Gemini` · `RAG` · `Streamlit` | [Código](https://github.com/matheusbgoes/FinAI-Agente-de-Inteligencia-Financeira) · [Demo](https://finai-matheusgoes.streamlit.app/) |
-| **AWS S3 + Lambda** | Pipeline event-driven com validação de payload, logs JSON no CloudWatch e testes | `Python` · `AWS Lambda` · `S3` · `unittest` · `CI` | [Código](https://github.com/matheusbgoes/aws-lambda-s3-automation) |
-| **AWS Step Functions & IaC** | Orquestração de fluxo condicional (ASL/JSONPath) e bucket S3 via CloudFormation | `AWS Step Functions` · `CloudFormation` · `IaC` | [Código](https://github.com/matheusbgoes/meu-workflow-aws-step-functions) |
+| **Vantage ERP** | Gestão de inventário + previsão de ruptura de estoque (Vantage AI) | `Java` · `Spring Boot` · `PostgreSQL` · `React` · `Docker` | [![CI](https://github.com/matheusbgoes/vantage-erp/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusbgoes/vantage-erp/actions/workflows/ci.yml) · [Código](https://github.com/matheusbgoes/vantage-erp) · [Demo](https://vantage-erp-backend.onrender.com/) |
+| **FinAI** | Assistente de educação financeira com RAG local, guardrails e chat | `Python` · `Google Gemini` · `RAG` · `Streamlit` | [Código](https://github.com/matheusbgoes/FinAI-Agente-de-Inteligencia-Financeira) · [Demo](https://finai-matheusgoes.streamlit.app/) |
+| **AWS S3 + Lambda** | Pipeline event-driven com validação, logs CloudWatch e testes | `Python` · `AWS Lambda` · `S3` · `unittest` | [![CI](https://github.com/matheusbgoes/aws-lambda-s3-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusbgoes/aws-lambda-s3-automation/actions/workflows/ci.yml) · [Código](https://github.com/matheusbgoes/aws-lambda-s3-automation) |
+| **AWS Step Functions** | Orquestração condicional (ASL/JSONPath) + bucket S3 via CloudFormation | `AWS Step Functions` · `CloudFormation` · `IaC` | [Código](https://github.com/matheusbgoes/meu-workflow-aws-step-functions) |
+
+---
+
+### 🎓 Formação & Certificações Aplicadas
+
+> Não coleciono certificados — transformo o aprendizado em sistemas publicados e testados.
+
+| Formação / Certificação | Foco | Aplicação Prática |
+| :--- | :--- | :--- |
+| **Análise e Desenv. de Sistemas** *(UNINTER · 2027)* | Engenharia de Software, Bancos & APIs | Base formal aplicada diariamente no estágio na Hemobrás |
+| **Anthropic Learning (18 cursos oficiais, 2026)** | Claude API, MCP, Claude Code, Bedrock & Vertex AI | Fluxos com LLMs, *system instructions*, guardrails e integração via API |
+| **Google AI Professional Certificate** *(2026)* | Engenharia de Prompt & IA Responsável | Aplicado no projeto **FinAI** (RAG local com Google Gemini + Streamlit) |
+| **Cloud Fundamentals AWS** *(DIO / GFT & AWS, 2026)* | S3, Lambda, IAM, Step Functions & CloudFormation | Aplicado nos repositórios **AWS S3 + Lambda** e **Step Functions** |
+| **Python para Análise de Dados** *(DIO / Accenture, 2026)* | Automação, Pandas & Tratamento de Dados | Consolidado nos scripts de automação e relatórios (50k+ registros/mês) |
 
 ---
 
@@ -54,16 +69,6 @@
 | **Backend & Web** | `Node.js` · `Express` · `Spring Boot` · `FastAPI` · `React` · `Next.js` · `Tailwind CSS` |
 | **Dados & Bancos** | `MySQL 8` · `PostgreSQL` · `Supabase` · `Sequelize` · `JPA/Hibernate` · `Pandas` · `Power BI` |
 | **Cloud, DevOps & IA** | `AWS (Lambda, S3, Step Functions, EC2, RDS)` · `Docker` · `Linux` · `Nginx` · `GitHub Actions` · `RAG` · `MCP` |
-
----
-
-### 🎓 Formação & Certificações
-
-- 🎓 **Análise e Desenvolvimento de Sistemas** — Universidade UNINTER *(Previsão: 2027)*
-- 🤖 **Anthropic Learning Platform (18 certificações oficiais, 2026)** — *Claude API, Model Context Protocol (MCP), Claude Code, Amazon Bedrock & Google Vertex AI*
-- 🧠 **Google AI Professional Certificate** — *Google & Coursera (2026)*
-- 🐍 **Python para Análise e Automação de Dados** — *DIO / Accenture (2026)*
-- ☁️ **Fundamentos de Arquitetura Cloud AWS** — *DIO / GFT & AWS (2026)*
 
 ---
 
