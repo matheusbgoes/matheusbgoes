@@ -17,21 +17,21 @@
 ### 💻 Professional Profile
 
 ```text
-💡 Developer in consolidation combining 9 years of business analytics & Python/SQL automation with production backend, database, and cloud engineering.
+💡 Software Developer in consolidation (Hemobrás – TI Intern, B.Tech. 2027), bringing 9 years of prior commercial management where I transitioned into coding through Python & SQL automations.
 ```
 
-- ⚙️ **Backend & Legacy Modernization (Hemobrás – GTIC):** Contributing to production corporate systems with **Node.js, TypeScript, Express, Sequelize, MySQL 8, Next.js & React** — including legacy Java/Servlets rewrite (56 tables, strict ACID schema contract), initial spreadsheet loads (`xlsx`), JWT/RBAC & refresh-token rotation (SHA-256 `httpOnly` cookies), `FULLTEXT` search, `node-cron` jobs, 60+ API/E2E checks, and Docker Compose + Nginx (TLS).
-- ☕ **Full Stack Architecture:** Building REST APIs in **Java 21 (Spring Boot)** with immutable DTOs (Java Records), OpenAPI/Swagger, centralized exception handling, PostgreSQL/Supabase, React, and Tailwind CSS.
-- 📊 **Data & Automation:** Designed Python ETL pipelines processing 50K+ monthly commercial records (65% faster reporting), SQL credit-risk analytics (+18% healthy approval rate), and REST integrations (-40% manual errors).
-- 🤖 **Cloud & Applied AI:** AWS Serverless (Lambda, S3, Step Functions, CloudFormation), RAG flows, and LLM integrations (Claude API, Model Context Protocol — MCP, Google Gemini, Amazon Bedrock, Google Vertex AI).
+- ⚙️ **Backend & Legacy Modernization (Hemobrás – GTIC):** Contributing to production internal systems with **Node.js, TypeScript, Express, Sequelize, MySQL 8, Next.js & React** — supporting legacy Java/Servlets rewrite (56 tables, ACID contract), initial spreadsheet loads (`xlsx`), JWT/RBAC & refresh-token rotation (SHA-256 `httpOnly` cookies), `FULLTEXT` search, `node-cron` jobs, 60+ API/E2E checks, and Docker Compose + Nginx (TLS).
+- ☕ **Full Stack & Live Projects:** Building REST APIs in **Java (Spring Boot)** with immutable DTOs (Java Records), OpenAPI/Swagger, PostgreSQL/Supabase, React, Tailwind CSS, Docker Compose, and GitHub Actions CI.
+- 📊 **Practical Automation Background (Prior Commercial Management):** Built Python scripts automating 50K+ monthly operational records (-65% report time), MySQL risk queries (+18% healthy credit approval), and REST integrations (-40% manual errors).
+- 🤖 **Cloud & Applied AI:** AWS Serverless (Lambda, S3, Step Functions, CloudFormation), RAG flows with guardrails, and LLM integrations (Claude API, Model Context Protocol — MCP, Google Gemini, Amazon Bedrock, Google Vertex AI).
 
 ---
 
 ### 🚀 Featured Projects
 
-- **[Vantage ERP](https://github.com/matheusbgoes/vantage-erp)** — Full Stack inventory management & predictive demand platform (`Java 21`, `Spring Boot`, `PostgreSQL/Supabase`, `React`, `Tailwind CSS`, `Docker`)
-- **[FinAI - Agente de Inteligência Financeira](https://github.com/matheusbgoes/FinAI-Agente-de-Inteligencia-Financeira)** — Conversational RAG assistant built with `Python`, `Google Gemini`, and `Streamlit`
-- **[AWS Serverless & Step Functions](https://github.com/matheusbgoes/aws-lambda-s3-automation)** · **[Workflow ASL & CloudFormation](https://github.com/matheusbgoes/meu-workflow-aws-step-functions)** — Event-driven S3/Lambda automation, state machines (ASL), and IaC templates
+- **[Vantage ERP](https://github.com/matheusbgoes/vantage-erp)** ([Live Demo](https://vantage-erp-backend.onrender.com/)) — Full Stack inventory management & predictive demand platform (`Java`, `Spring Boot`, `PostgreSQL/Supabase`, `React`, `Tailwind CSS`, `Docker`, `CI`)
+- **[FinAI - Agente de Inteligência Financeira](https://github.com/matheusbgoes/FinAI-Agente-de-Inteligencia-Financeira)** ([Live Demo](https://finai-matheusgoes.streamlit.app/)) — Conversational RAG assistant built with `Python`, `Google Gemini`, and `Streamlit`
+- **[AWS Serverless & Step Functions](https://github.com/matheusbgoes/aws-lambda-s3-automation)** · **[Workflow ASL & CloudFormation](https://github.com/matheusbgoes/meu-workflow-aws-step-functions)** — Event-driven S3/Lambda automation (`unittest` + `CI`), state machines (ASL), and IaC templates
 
 ---
 
@@ -39,7 +39,7 @@
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` · `TypeScript` · `Java (21)` · `JavaScript` · `SQL` |
+| **Languages** | `Python` · `TypeScript` · `Java` · `JavaScript` · `SQL` |
 | **Backend & Web** | `Node.js` · `Express` · `Spring Boot` · `FastAPI` · `React` · `Next.js` · `Tailwind CSS` |
 | **Databases & Data** | `MySQL 8` · `PostgreSQL` · `Supabase` · `Sequelize` · `JPA/Hibernate` · `Pandas` · `Power BI` |
 | **Cloud, DevOps & AI** | `AWS (Lambda, S3, Step Functions, EC2, RDS)` · `Docker` · `Linux` · `Nginx` · `Claude API / MCP` · `RAG` |
